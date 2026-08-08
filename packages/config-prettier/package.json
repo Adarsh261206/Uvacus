@@ -1,0 +1,15 @@
+{
+  "name": "@uvacas/prettier-config",
+  "version": "3.0.0",
+  "private": true,
+  "license": "UNLICENSED",
+  "exports": {
+    ".": "./index.mjs"
+  },
+  "devDependencies": {
+    "prettier": "^3.5.0"
+  },
+  "peerDependencies": {
+    "prettier": ">=3.0.0"
+  }
+}

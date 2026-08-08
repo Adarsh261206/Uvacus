@@ -1,0 +1,41 @@
+{
+  "name": "@uvacas/api",
+  "version": "3.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch --env-file=.env src/index.ts",
+    "build": "tsc",
+    "lint": "eslint . --max-warnings 0",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "clean": "rm -rf dist"
+  },
+  "dependencies": {
+    "@hono/node-server": "^2.0.8",
+    "@uvacas/database": "workspace:*",
+    "@uvacas/redis": "workspace:*",
+    "bcryptjs": "^3.0.3",
+    "hono": "^4.12.27",
+    "jose": "^6.2.3",
+    "pino": "^9.6.0",
+    "qrcode": "^1.5.4",
+    "sharp": "^0.35.3",
+    "speakeasy": "^2.0.0",
+    "zod": "^4.4.3"
+  },
+  "devDependencies": {
+    "@types/bcryptjs": "^3.0.0",
+    "@types/node": "^22.20.0",
+    "@types/qrcode": "^1.5.6",
+    "@types/speakeasy": "^2.0.10",
+    "@uvacas/eslint-config": "workspace:*",
+    "@uvacas/prettier-config": "workspace:*",
+    "@uvacas/tsconfig": "workspace:*",
+    "eslint": "^9.25.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.8.0",
+    "vitest": "^3.1.0"
+  }
+}

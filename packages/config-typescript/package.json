@@ -1,0 +1,14 @@
+{
+  "name": "@uvacas/tsconfig",
+  "version": "3.0.0",
+  "private": true,
+  "license": "UNLICENSED",
+  "publishConfig": {
+    "access": "restricted"
+  },
+  "files": [
+    "base.json",
+    "nextjs.json",
+    "node.json"
+  ]
+}
